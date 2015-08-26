@@ -4,12 +4,18 @@
 ## Ideas
 * Compare encrypted DB proxy performance to a non-ecrypted (non-proxy) database with the same data and database
 
+## Definitions
+* **Order Preserving Encryption**: An encryption scheme where the sort order of cipher texts matches the sort order of the corresponding plaintexts. 
+
 ## Insights
 * **Homomorphic Encryption**: A crypto system that allows computations to be performed on data without decrypting it.
 * **Partial Homomorphic Encryption **
 
 ## References
-https://css.csail.mit.edu/cryptdb/
+* CryptDB Paper
+  * https://css.csail.mit.edu/cryptdb/
+* Order Preserving Encryption Paper
+  * https://eprint.iacr.org/2013/129.pdf
 * Google's implementation of an encrypted db
    * https://github.com/google/encrypted-bigquery-client
 * IBM's Homomorphic Encryption Implementation
